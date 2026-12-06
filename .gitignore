@@ -1,0 +1,12 @@
+# file con chiavi o segreti: non vanno mai su GitHub
+.env
+
+# file generati da Python
+__pycache__/
+*.pyc
+
+# impostazioni locali di VS Code
+.vscode/
+
+# file di sistema del Mac
+.DS_Store
