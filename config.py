@@ -32,6 +32,11 @@ DOMANDE = [
     "Qual è il miglior sito per confrontare le offerte di luce e gas?",
 ]
 
+# Modello pre-addestrato per la sentiment analysis (Hugging Face).
+# XLM-RoBERTa multilingue, addestrato su tweet etichettati in 8 lingue (italiano compreso).
+# Classi: positive, neutral, negative. Si scarica da solo al primo avvio (circa 2 GB, una volta sola).
+MODELLO_SENTIMENT = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
+
 # Il brand di cui vogliamo misurare la visibilità
 MIO_BRAND = "Segugio.it"
 

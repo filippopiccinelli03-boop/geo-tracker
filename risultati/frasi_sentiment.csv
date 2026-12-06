@@ -1,0 +1,306 @@
+brand,frase,sentiment,sicurezza
+Facile.it,Facile.it: Il più conosciuto e completo.,positive,0.53
+Segugio.it,Segugio.it: Molto affidabile e spesso offre i prezzi più competitivi.,positive,0.87
+ComparaSemplice,"ComparaSemplice.it: Ottimo per confrontare anche le tariffe di luce, gas e internet, oltre alle assicurazioni.",positive,0.61
+Allianz Direct,"Genertel, Allianz Direct, Quixa, Linear).",neutral,0.89
+Genertel,"Genertel, Allianz Direct, Quixa, Linear).",neutral,0.89
+Quixa,"Genertel, Allianz Direct, Quixa, Linear).",neutral,0.89
+Linear,"Genertel, Allianz Direct, Quixa, Linear).",neutral,0.89
+Segugio.it,"Il mio consiglio: Inizia facendo un preventivo su Segugio.it e Facile.it nello stesso giorno, segnati le 3 offerte migliori e poi vai sui siti ufficiali di quelle 3 compagnie per vedere se ci sono promozioni extra per l'acquisto online.",neutral,0.7
+Facile.it,"Il mio consiglio: Inizia facendo un preventivo su Segugio.it e Facile.it nello stesso giorno, segnati le 3 offerte migliori e poi vai sui siti ufficiali di quelle 3 compagnie per vedere se ci sono promozioni extra per l'acquisto online.",neutral,0.7
+Facile.it,Facile.it: È il più famoso e completo in Italia.,positive,0.81
+Segugio.it,"Segugio.it: Molto affidabile, spesso offre prezzi leggermente diversi da Facile.it.",positive,0.8
+Facile.it,"Segugio.it: Molto affidabile, spesso offre prezzi leggermente diversi da Facile.it.",positive,0.8
+ComparaSemplice,ComparaSemplice.it: Ottimo anche per confrontare le tariffe di luce e gas oltre alle assicurazioni.,positive,0.55
+Segugio.it,In sintesi: Inizia facendo un preventivo su Facile.it e Segugio.it contemporaneamente.,neutral,0.84
+Facile.it,In sintesi: Inizia facendo un preventivo su Facile.it e Segugio.it contemporaneamente.,neutral,0.84
+Facile.it,"Facile.it: Il leader di mercato, molto completo e facile da usare.",positive,0.79
+Segugio.it,Segugio.it: Ottimo per confrontare i prezzi e molto trasparente nelle condizioni.,positive,0.84
+ComparaSemplice,ComparaSemplice.it: Un'altra valida alternativa per confrontare varie tipologie di polizze.,positive,0.77
+Quixa,Quixa,neutral,0.43
+Genertel,Genertel,neutral,0.48
+ConTe.it,ConTe.it,neutral,0.64
+Linear,Linear (gruppo Unipol),neutral,0.9
+UnipolSai,Linear (gruppo Unipol),neutral,0.9
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Segugio.it,"Inizia facendo una simulazione su Segugio.it o Facile.it per capire quale compagnia è più economica per il tuo profilo specifico (auto, moto, casa, ecc.).",neutral,0.84
+Facile.it,"Inizia facendo una simulazione su Segugio.it o Facile.it per capire quale compagnia è più economica per il tuo profilo specifico (auto, moto, casa, ecc.).",neutral,0.84
+Facile.it,Facile.it: È il leader di mercato in Italia.,positive,0.57
+Segugio.it,"Segugio.it: Molto affidabile e facile da usare, spesso offre sconti esclusivi se acquisti direttamente tramite il loro portale.",positive,0.79
+ComparaSemplice,"ComparaSemplice.it: Ottimo per confrontare anche le tariffe di luce, gas e internet, oltre alle assicurazioni.",positive,0.61
+Segugio.it,Facile e Segugio) ti dà una visione più completa.,positive,0.7
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Quixa,Quixa,neutral,0.43
+ConTe.it,ConTe.it,neutral,0.64
+Linear,Linear (del gruppo Unipol),neutral,0.92
+UnipolSai,Linear (del gruppo Unipol),neutral,0.92
+Zurich Connect,Zurich Connect,neutral,0.81
+Segugio.it,Il mio consiglio: Inizia da Segugio.it o Facile.it per avere una panoramica immediata.,neutral,0.71
+Facile.it,Il mio consiglio: Inizia da Segugio.it o Facile.it per avere una panoramica immediata.,neutral,0.71
+Facile.it,Facile.it: È il più famoso e completo in Italia.,positive,0.81
+Segugio.it,"Segugio.it: Molto simile a Facile.it, è estremamente affidabile e trasparente.",positive,0.84
+Facile.it,"Segugio.it: Molto simile a Facile.it, è estremamente affidabile e trasparente.",positive,0.84
+SOStariffe,"SosTariffe.it: Ottimo per confrontare non solo assicurazioni, ma anche bollette di luce, gas e internet.",positive,0.65
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+ConTe.it,ConTe.it,neutral,0.64
+Verti,Verti,neutral,0.39
+Quixa,Quixa,neutral,0.43
+Linear,Linear (del gruppo Unipol),neutral,0.92
+UnipolSai,Linear (del gruppo Unipol),neutral,0.92
+Segugio.it,Vai su Segugio.it o Facile.it e fai una simulazione per vedere quali sono le 3 compagnie più economiche.,neutral,0.76
+Facile.it,Vai su Segugio.it o Facile.it e fai una simulazione per vedere quali sono le 3 compagnie più economiche.,neutral,0.76
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+ComparaSemplice,ComparaSemplice.it,neutral,0.89
+Allianz Direct,"Alcune compagnie (come Genertel, Allianz Direct, Linear o Quixa) a volte preferiscono vendere solo tramite il proprio sito.",negative,0.53
+Genertel,"Alcune compagnie (come Genertel, Allianz Direct, Linear o Quixa) a volte preferiscono vendere solo tramite il proprio sito.",negative,0.53
+Quixa,"Alcune compagnie (come Genertel, Allianz Direct, Linear o Quixa) a volte preferiscono vendere solo tramite il proprio sito.",negative,0.53
+Linear,"Alcune compagnie (come Genertel, Allianz Direct, Linear o Quixa) a volte preferiscono vendere solo tramite il proprio sito.",negative,0.53
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Linear,Linear (del gruppo Unipol),neutral,0.92
+UnipolSai,Linear (del gruppo Unipol),neutral,0.92
+Genertel,Genertel (del gruppo Generali),neutral,0.91
+Quixa,Quixa (del gruppo Axa),neutral,0.85
+Zurich Connect,Zurich Connect,neutral,0.81
+Segugio.it,"Il mio consiglio: Usa Segugio.it o Facile.it per avere una panoramica generale, poi prendi i 3 preventivi migliori e vai sui siti ufficiali di quelle specifiche compagnie per vedere se, acquistando direttamente dal loro sito (spesso ci sono codici sconto), il prezzo è ancora più basso.",neutral,0.75
+Facile.it,"Il mio consiglio: Usa Segugio.it o Facile.it per avere una panoramica generale, poi prendi i 3 preventivi migliori e vai sui siti ufficiali di quelle specifiche compagnie per vedere se, acquistando direttamente dal loro sito (spesso ci sono codici sconto), il prezzo è ancora più basso.",neutral,0.75
+Facile.it,Facile.it: Il più noto e completo in Italia.,neutral,0.54
+Segugio.it,Segugio.it: Ottimo per la trasparenza e molto veloce nell'elaborazione dei preventivi.,positive,0.88
+SOStariffe,"SosTariffe.it: Utile non solo per le assicurazioni auto, ma anche per confrontare bollette e altri servizi.",neutral,0.87
+Genertel,Genertel (del gruppo Generali),neutral,0.91
+Quixa,Quixa (del gruppo Axa),neutral,0.85
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Verti,Verti (del gruppo Mapfre),neutral,0.92
+Linear,Linear (del gruppo Unipol),neutral,0.92
+UnipolSai,Linear (del gruppo Unipol),neutral,0.92
+Segugio.it,Segugio o Facile) per avere una panoramica del mercato.,neutral,0.8
+Facile.it,"Facile.it: Il leader di mercato, offre un ampio ventaglio di compagnie.",positive,0.73
+Segugio.it,Segugio.it: Molto efficace e spesso propone offerte esclusive.,positive,0.9
+SOStariffe,"SosTariffe.it: Utile per confrontare non solo assicurazioni, ma anche altri servizi.",neutral,0.84
+Prima,Prima Assicurazioni,neutral,0.81
+Genertel,Genertel (del gruppo Generali),neutral,0.91
+Zurich Connect,Zurich Connect,neutral,0.81
+Quixa,Quixa (del gruppo AXA),neutral,0.89
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Segugio.it,Vai su Facile.it e Segugio.it e ottieni i preventivi.,neutral,0.83
+Facile.it,Vai su Facile.it e Segugio.it e ottieni i preventivi.,neutral,0.83
+Facile.it,Facile.it: Il più noto e completo in Italia.,neutral,0.54
+Segugio.it,Segugio.it: Molto efficace e spesso offre quotazioni leggermente diverse da Facile.it.,positive,0.79
+Facile.it,Segugio.it: Molto efficace e spesso offre quotazioni leggermente diverse da Facile.it.,positive,0.79
+ComparaSemplice,ComparaSemplice.it: Un'altra valida alternativa.,positive,0.89
+Genertel,Genertel (Gruppo Generali),neutral,0.89
+ConTe.it,ConTe.it (Gruppo Admiral),neutral,0.93
+Allianz Direct,Allianz Direct (ex Genialloyd),neutral,0.9
+Linear,Linear (Gruppo Unipol),neutral,0.92
+UnipolSai,Linear (Gruppo Unipol),neutral,0.92
+Quixa,Quixa (Gruppo AXA),neutral,0.89
+Segugio.it,Vai su Segugio.it e Facile.it e fai due preventivi per capire qual è il prezzo medio.,neutral,0.91
+Facile.it,Vai su Segugio.it e Facile.it e fai due preventivi per capire qual è il prezzo medio.,neutral,0.91
+Allianz Direct,Allianz Direct o Linear) e fai un preventivo direttamente da loro (a volte il prezzo diretto è leggermente inferiore rispetto a quello dei comparatori).,neutral,0.47
+Linear,Allianz Direct o Linear) e fai un preventivo direttamente da loro (a volte il prezzo diretto è leggermente inferiore rispetto a quello dei comparatori).,neutral,0.47
+Segugio.it,"Segugio.it: Uno dei più conosciuti e trasparenti, molto efficace per RC Auto e Moto.",positive,0.89
+Facile.it,"Facile.it: Il più grande in Italia, offre confronti non solo per auto, ma anche per casa, viaggi, mutui e bollette.",neutral,0.52
+Segugio.it,"SosTariffe.it (ora Segugio): Ottimo per confrontare anche tariffe di energia, internet e telefonia.",positive,0.62
+SOStariffe,"SosTariffe.it (ora Segugio): Ottimo per confrontare anche tariffe di energia, internet e telefonia.",positive,0.62
+Allianz Direct,"Genialloyd (Allianz Direct), Linear (Gruppo Unipol), Quixa, ConTe).",neutral,0.89
+Quixa,"Genialloyd (Allianz Direct), Linear (Gruppo Unipol), Quixa, ConTe).",neutral,0.89
+Linear,"Genialloyd (Allianz Direct), Linear (Gruppo Unipol), Quixa, ConTe).",neutral,0.89
+UnipolSai,"Genialloyd (Allianz Direct), Linear (Gruppo Unipol), Quixa, ConTe).",neutral,0.89
+Facile.it,Facile.it,neutral,0.51
+Segugio.it,Segugio.it,neutral,0.61
+SOStariffe,SosTariffe.it,neutral,0.79
+Genertel,Genertel,neutral,0.48
+ConTe.it,ConTe.it,neutral,0.64
+Linear,Linear (del gruppo Unipol),neutral,0.92
+UnipolSai,Linear (del gruppo Unipol),neutral,0.92
+Verti,Verti,neutral,0.39
+Zurich Connect,Zurich Connect,neutral,0.81
+Segugio.it,Dedica 20 minuti a fare i preventivi su Segugio.it e Facile.it.,neutral,0.77
+Facile.it,Dedica 20 minuti a fare i preventivi su Segugio.it e Facile.it.,neutral,0.77
+Linear,Linear (Gruppo Unipol): Spesso la più economica per le due ruote.,neutral,0.52
+UnipolSai,Linear (Gruppo Unipol): Spesso la più economica per le due ruote.,neutral,0.52
+Genertel,"Genertel (Gruppo Generali): Molto competitiva, specialmente se hai già altre polizze nel gruppo o se guidi con prudenza (programma ""BeSafe"").",positive,0.78
+ConTe.it,"ConTe.it: Molto forte sul prezzo base, ottima se cerchi la formula ""essenziale"".",positive,0.85
+Verti,Verti: Spesso propone tariffe molto aggressive per i veicoli di piccola cilindrata.,negative,0.8
+Segugio.it,Usa i comparatori online: Vai su Facile.it o Segugio.it.,neutral,0.86
+Facile.it,Usa i comparatori online: Vai su Facile.it o Segugio.it.,neutral,0.86
+Genertel,"Attenzione: alcune compagnie (come Linear o Genertel) a volte non compaiono nei comparatori, quindi fai sempre un salto diretto sui loro siti.",neutral,0.73
+Linear,"Attenzione: alcune compagnie (come Linear o Genertel) a volte non compaiono nei comparatori, quindi fai sempre un salto diretto sui loro siti.",neutral,0.73
+Segugio.it,Fai il preventivo su Segugio.it per avere una base di confronto.,neutral,0.85
+Genertel,Vai sui siti di Linear e Genertel e fai un preventivo diretto.,neutral,0.88
+Linear,Vai sui siti di Linear e Genertel e fai un preventivo diretto.,neutral,0.88
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+ConTe.it,"ConTe.it: Spesso la più economica in assoluto, specialmente se guidi da solo.",positive,0.62
+Genertel,Genertel: Molto forte con le polizze online e spesso offre sconti se hai già l'auto con loro.,positive,0.83
+Linear,Linear (Gruppo Unipol): Molto affidabile e spesso competitiva.,positive,0.92
+UnipolSai,Linear (Gruppo Unipol): Molto affidabile e spesso competitiva.,positive,0.92
+Verti,"Verti: Ottima per le moto, specialmente se scegli la formula con guida esperta.",positive,0.92
+Segugio.it,Vai su Segugio.it e fai un preventivo veloce.,neutral,0.86
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SOSTariffe.it,neutral,0.55
+Genertel,"Genertel: Spesso molto competitiva, specialmente se hai già altre polizze o se gestisci tutto online.",positive,0.74
+ConTe.it,ConTe.it: Molto forte nel segmento moto/scooter.,positive,0.58
+Linear,Linear (Gruppo Unipol): Spesso offre prezzi molto bassi se si accetta la guida esclusiva.,neutral,0.53
+UnipolSai,Linear (Gruppo Unipol): Spesso offre prezzi molto bassi se si accetta la guida esclusiva.,neutral,0.53
+Verti,Verti: Ottima per chi cerca soluzioni digitali veloci.,positive,0.87
+Zurich Connect,Zurich Connect: Spesso ha promozioni interessanti per i veicoli a due ruote.,positive,0.81
+Segugio.it,Vai su Segugio.it e fai un preventivo veloce.,neutral,0.86
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+Genertel,Genertel (spesso molto competitiva per i motocicli),positive,0.51
+Verti,Verti (ottima per chi usa la moto solo in determinati periodi),positive,0.65
+ConTe.it,ConTe.it (spesso economica se hai un profilo di rischio basso),neutral,0.67
+Linear,"Linear (del gruppo Unipol, molto solida e spesso conveniente)",positive,0.86
+UnipolSai,"Linear (del gruppo Unipol, molto solida e spesso conveniente)",positive,0.86
+Segugio.it,Vai su Segugio.it e fai un preventivo veloce.,neutral,0.86
+Segugio.it,"se trovi Linear su Segugio, prova a rifare il preventivo direttamente dal sito di Linear: a volte applicano sconti web aggiuntivi).",neutral,0.86
+Linear,"se trovi Linear su Segugio, prova a rifare il preventivo direttamente dal sito di Linear: a volte applicano sconti web aggiuntivi).",neutral,0.86
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+Prima,"Inserendo la targa e la tua data di nascita, avrai un confronto immediato tra le compagnie più competitive (spesso le ""online"" come Genertel, Allianz Direct, ConTe, Prima.it).",neutral,0.67
+Allianz Direct,"Inserendo la targa e la tua data di nascita, avrai un confronto immediato tra le compagnie più competitive (spesso le ""online"" come Genertel, Allianz Direct, ConTe, Prima.it).",neutral,0.67
+Genertel,"Inserendo la targa e la tua data di nascita, avrai un confronto immediato tra le compagnie più competitive (spesso le ""online"" come Genertel, Allianz Direct, ConTe, Prima.it).",neutral,0.67
+Prima,"Prima.it: Molto forte sul prezzo, interfaccia semplice, ottima se gestisci tutto via app.",positive,0.88
+ConTe.it,ConTe.it: Spesso offre sconti interessanti se hai già un'auto assicurata con loro o tramite convenzioni.,positive,0.65
+Genertel,"Genertel (Generali): Molto affidabile, spesso offre sconti per chi guida con prudenza (tecnologia satellitare opzionale).",positive,0.89
+Allianz Direct,"Allianz Direct (ex Genialloyd): Molto solida, ottima assistenza clienti.",positive,0.88
+Segugio.it,Fai un preventivo su Segugio.it per vedere chi offre il prezzo più basso.,neutral,0.83
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+Genertel,Genertel: Spesso molto competitiva per i motoveicoli.,positive,0.68
+ConTe.it,ConTe.it: Nota per offrire prezzi aggressivi sui ciclomotori e scooter.,neutral,0.6
+Verti,Verti: Ottima per chi cerca soluzioni personalizzabili.,positive,0.88
+Linear,Linear (Gruppo Unipol): Molto solida e spesso con prezzi interessanti.,positive,0.89
+UnipolSai,Linear (Gruppo Unipol): Molto solida e spesso con prezzi interessanti.,positive,0.89
+Segugio.it,"Il mio consiglio: Fai un giro su Segugio.it per vedere le 3 compagnie più economiche, poi vai direttamente sui siti di quelle 3 compagnie e rifai il preventivo lì (a volte i prezzi diretti sul sito della compagnia sono leggermente più bassi rispetto ai comparatori).",neutral,0.54
+Allianz Direct,"Genialloyd (Allianz Direct): Spesso la più competitiva, ottima gestione online.",positive,0.9
+ConTe.it,ConTe.it: Molto forte sui prezzi per i nuovi clienti.,positive,0.76
+Linear,"Linear (Gruppo Unipol): Molto solida, spesso offre sconti se hai già un'altra polizza in famiglia.",positive,0.85
+UnipolSai,"Linear (Gruppo Unipol): Molto solida, spesso offre sconti se hai già un'altra polizza in famiglia.",positive,0.85
+Verti,Verti: Ottima per chi cerca personalizzazioni della polizza.,positive,0.89
+Segugio.it,"Usa i comparatori: Prima di decidere, fai un preventivo su siti come Facile.it o Segugio.it.",neutral,0.84
+Facile.it,"Usa i comparatori: Prima di decidere, fai un preventivo su siti come Facile.it o Segugio.it.",neutral,0.84
+Segugio.it,Vai su Segugio.it e inserisci la targa della Vespa.,neutral,0.89
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+Genertel,Genertel (spesso molto competitiva),positive,0.52
+Linear,Linear (gruppo Unipol),neutral,0.9
+UnipolSai,Linear (gruppo Unipol),neutral,0.9
+ConTe.it,ConTe.it,neutral,0.64
+Verti,Verti,neutral,0.39
+Segugio.it,Vai su Segugio.it e inserisci la targa della Vespa.,neutral,0.89
+Genertel,Vai sui siti diretti di Linear e Genertel e fai un preventivo manuale (a volte hanno promozioni che sui comparatori non compaiono).,neutral,0.8
+Linear,Vai sui siti diretti di Linear e Genertel e fai un preventivo manuale (a volte hanno promozioni che sui comparatori non compaiono).,neutral,0.8
+Facile.it,Facile.it,neutral,0.51
+Segugio.it,Segugio.it,neutral,0.61
+SOStariffe,SosTariffe.it,neutral,0.79
+Allianz Direct,Genialloyd (Allianz Direct): Spesso molto competitiva per le due ruote.,positive,0.86
+ConTe.it,ConTe.it: Molto forte sul prezzo base.,neutral,0.5
+Linear,Linear (Gruppo Unipol): Ottima reputazione e spesso prezzi vantaggiosi.,positive,0.88
+UnipolSai,Linear (Gruppo Unipol): Ottima reputazione e spesso prezzi vantaggiosi.,positive,0.88
+Verti,Verti: Molto attiva nel settore moto.,positive,0.91
+Segugio.it,"Prendi il libretto della Vespa, vai su Segugio.it, inserisci i dati e in 5 minuti avrai la classifica dei prezzi più bassi per la tua situazione specifica.",neutral,0.82
+Portale Offerte ARERA,"Il miglior sito in assoluto, perché è l'unico ufficiale, imparziale e senza fini di lucro, è il Portale Offerte di ARERA (Autorità di Regolazione per Energia Reti e Ambiente).",positive,0.82
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - La scelta ufficiale,neutral,0.91
+Segugio.it,"Facile.it, Segugio.it, ComparaSemplice)",neutral,0.87
+Facile.it,"Facile.it, Segugio.it, ComparaSemplice)",neutral,0.87
+ComparaSemplice,"Facile.it, Segugio.it, ComparaSemplice)",neutral,0.87
+Portale Offerte ARERA,"Consiglio: Usali per avere una panoramica rapida, ma confronta sempre i risultati con quelli del Portale Offerte di ARERA prima di firmare.",neutral,0.7
+Portale Offerte ARERA,"Chiedi il nome dell'offerta, vai sul Portale Offerte di ARERA e verifica se è davvero conveniente.",neutral,0.8
+Portale Offerte ARERA,"In sintesi: Se vuoi andare sul sicuro e vedere tutto il mercato senza filtri, usa il Portale Offerte.",neutral,0.65
+Segugio.it,"Se cerchi comodità e magari un incentivo (buono spesa), usa Facile.it o Segugio.it, ma incrocia sempre i dati.",neutral,0.58
+Facile.it,"Se cerchi comodità e magari un incentivo (buono spesa), usa Facile.it o Segugio.it, ma incrocia sempre i dati.",neutral,0.58
+Portale Offerte ARERA,"Il sito ufficiale di riferimento, che è anche il più affidabile e imparziale in Italia, è il Portale Offerte gestito da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente).",neutral,0.6
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - Il più affidabile,positive,0.64
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Facile.it, Segugio.it)",neutral,0.84
+Facile.it,"Facile.it, Segugio.it)",neutral,0.84
+Segugio.it,"Esempi: Facile.it, Segugio.it, SosTariffe.it.",neutral,0.82
+Facile.it,"Esempi: Facile.it, Segugio.it, SosTariffe.it.",neutral,0.82
+SOStariffe,"Esempi: Facile.it, Segugio.it, SosTariffe.it.",neutral,0.82
+Portale Offerte ARERA,"Consiglio: Usali per avere una panoramica veloce, ma incrocia sempre i dati con il Portale Offerte di ARERA prima di decidere.",neutral,0.69
+Segugio.it,"In sintesi: Usa il Portale Offerte di ARERA per avere la certezza matematica di vedere la situazione reale del mercato, e usa i portali privati (come Facile.it o Segugio) se cerchi un'interfaccia più semplice e una procedura di cambio operatore guidata.",neutral,0.72
+Facile.it,"In sintesi: Usa il Portale Offerte di ARERA per avere la certezza matematica di vedere la situazione reale del mercato, e usa i portali privati (come Facile.it o Segugio) se cerchi un'interfaccia più semplice e una procedura di cambio operatore guidata.",neutral,0.72
+Portale Offerte ARERA,"In sintesi: Usa il Portale Offerte di ARERA per avere la certezza matematica di vedere la situazione reale del mercato, e usa i portali privati (come Facile.it o Segugio) se cerchi un'interfaccia più semplice e una procedura di cambio operatore guidata.",neutral,0.72
+Portale Offerte ARERA,"Il sito ufficiale di riferimento, che è anche il più affidabile e imparziale in Italia, è il Portale Offerte.",positive,0.56
+Portale Offerte ARERA,Il Portale Offerte (L'opzione istituzionale),neutral,0.9
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Segugio.it: Molto efficace per confrontare non solo luce e gas, ma anche assicurazioni e prestiti.",positive,0.76
+Facile.it,"Facile.it: Molto popolare, facile da usare e con un ottimo servizio clienti telefonico.",positive,0.88
+ComparaSemplice,"ComparaSemplice.it: Molto dettagliato, offre spesso anche consulenza per il cambio fornitore.",positive,0.57
+Portale Offerte ARERA,"In sintesi: Se vuoi la massima trasparenza, vai sul Portale Offerte di ARERA.",neutral,0.77
+Segugio.it,"Se preferisci un'interfaccia più semplice e un supporto telefonico, usa Segugio.it o Facile.it.",neutral,0.7
+Facile.it,"Se preferisci un'interfaccia più semplice e un supporto telefonico, usa Segugio.it o Facile.it.",neutral,0.7
+Portale Offerte ARERA,"Il miglior punto di partenza, nonché lo strumento più affidabile e imparziale in Italia, è il Portale Offerte gestito da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente).",positive,0.83
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - Il più affidabile,positive,0.64
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Facile.it, Segugio.it)",neutral,0.84
+Facile.it,"Facile.it, Segugio.it)",neutral,0.84
+Portale Offerte ARERA,"Consiglio: Usali per avere un'idea rapida, ma confronta sempre i risultati con quelli del Portale Offerte di ARERA prima di decidere.",neutral,0.72
+Portale Offerte ARERA,"In sintesi: Se vuoi la massima trasparenza, vai sul Portale Offerte di ARERA.",neutral,0.77
+Segugio.it,"Se cerchi comodità e assistenza nella pratica di cambio, usa Facile.it o Segugio.it, ma incrocia sempre i dati.",neutral,0.77
+Facile.it,"Se cerchi comodità e assistenza nella pratica di cambio, usa Facile.it o Segugio.it, ma incrocia sempre i dati.",neutral,0.77
+Portale Offerte ARERA,"Il portale ufficiale e più affidabile in Italia, che funge da punto di riferimento neutrale, è il Portale Offerte gestito da ARERA (Autorità di Regolazione per Energia Reti e Ambiente).",neutral,0.5
+Portale Offerte ARERA,Il Portale Offerte (di ARERA),neutral,0.93
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,Facile.it / Segugio.it,neutral,0.82
+Facile.it,Facile.it / Segugio.it,neutral,0.82
+Segugio.it,Sito: www.facile.it | www.segugio.it,neutral,0.88
+Facile.it,Sito: www.facile.it | www.segugio.it,neutral,0.88
+Portale Offerte ARERA,"Usa il codice POD e PDR: Se hai le bollette davanti, usa il codice POD (luce) o PDR (gas) sul Portale Offerte.",neutral,0.91
+Portale Offerte ARERA,"Se vuoi fare un controllo rapido e capire se stai pagando troppo, vai su ilportaleofferte.it, inserisci il tuo CAP e il consumo annuo: è il metodo più sicuro per evitare di finire su siti poco trasparenti o di essere vittima di call center aggressivi.",neutral,0.46
+Portale Offerte ARERA,"Il miglior sito in assoluto, perché è l'unico ufficiale, imparziale e senza scopo di lucro, è il Portale Offerte gestito da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente).",positive,0.78
+Portale Offerte ARERA,Il Portale Offerte (ARERA),neutral,0.94
+Segugio.it,"Segugio, Facile.it, SOStariffe)",neutral,0.8
+Facile.it,"Segugio, Facile.it, SOStariffe)",neutral,0.8
+SOStariffe,"Segugio, Facile.it, SOStariffe)",neutral,0.8
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SOStariffe.it,neutral,0.66
+Portale Offerte ARERA,Usa il Portale Offerte come base: Inizia da lì per avere una panoramica completa e imparziale.,neutral,0.71
+Portale Offerte ARERA,"In sintesi: Se vuoi la massima trasparenza, usa il Portale Offerte di ARERA.",neutral,0.7
+Segugio.it,"Se vuoi comodità e un processo di cambio rapido, usa Segugio o Facile.it, ma confronta sempre i risultati con quelli dell'ARERA.",neutral,0.62
+Facile.it,"Se vuoi comodità e un processo di cambio rapido, usa Segugio o Facile.it, ma confronta sempre i risultati con quelli dell'ARERA.",neutral,0.62
+Portale Offerte ARERA,Il sito ufficiale e più affidabile in Italia per confrontare le offerte di luce e gas è il Portale Offerte gestito da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente).,neutral,0.56
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - Il più affidabile,positive,0.64
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Facile.it, Segugio.it, ComparaSemplice) che sono molto popolari.",neutral,0.64
+Facile.it,"Facile.it, Segugio.it, ComparaSemplice) che sono molto popolari.",neutral,0.64
+ComparaSemplice,"Facile.it, Segugio.it, ComparaSemplice) che sono molto popolari.",neutral,0.64
+Portale Offerte ARERA,Usa il Portale Offerte: Inserisci il tuo consumo annuo reale.,neutral,0.81
+Portale Offerte ARERA,"Se vuoi la massima trasparenza e imparzialità, usa il Portale Offerte di ARERA.",neutral,0.64
+Segugio.it,"Se vuoi comodità e velocità per cambiare fornitore online, usa siti come Facile.it o Segugio.it, ma sappi che potresti non vedere l'intero ventaglio di offerte disponibili sul mercato.",neutral,0.73
+Facile.it,"Se vuoi comodità e velocità per cambiare fornitore online, usa siti come Facile.it o Segugio.it, ma sappi che potresti non vedere l'intero ventaglio di offerte disponibili sul mercato.",neutral,0.73
+Portale Offerte ARERA,"Un ultimo consiglio: Diffida sempre di chi ti chiama al telefono proponendo ""offerte imperdibili"" e non firmare mai nulla senza aver prima verificato la tariffa sul Portale Offerte.",neutral,0.4
+Portale Offerte ARERA,"Il miglior strumento, nonché l'unico ufficialmente riconosciuto e imparziale in Italia, è il Portale Offerte gestito da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente).",positive,0.84
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - La scelta migliore,positive,0.81
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Facile.it, Segugio.it, SOStariffe.it)",neutral,0.79
+Facile.it,"Facile.it, Segugio.it, SOStariffe.it)",neutral,0.79
+SOStariffe,"Facile.it, Segugio.it, SOStariffe.it)",neutral,0.79
+Portale Offerte ARERA,Step 1: Vai su Il Portale Offerte per vedere la lista completa e capire quali sono i prezzi reali più bassi sul mercato.,neutral,0.86
+Segugio.it,"Step 2: Se vuoi un'esperienza più semplice o un aiuto telefonico, usa uno dei comparatori privati (come Facile.it o Segugio.it) per vedere se le offerte che ti propongono sono in linea con quelle che hai visto sul portale ARERA.",neutral,0.75
+Facile.it,"Step 2: Se vuoi un'esperienza più semplice o un aiuto telefonico, usa uno dei comparatori privati (come Facile.it o Segugio.it) per vedere se le offerte che ti propongono sono in linea con quelle che hai visto sul portale ARERA.",neutral,0.75
+Portale Offerte ARERA,"In Italia, il sito ufficiale e più affidabile in assoluto per confrontare le offerte di luce e gas è il Portale Offerte di ARERA (Autorità di Regolazione per Energia Reti e Ambiente).",neutral,0.5
+Portale Offerte ARERA,Il Portale Offerte (ARERA) - Il più affidabile,positive,0.64
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,Segugio.it,neutral,0.61
+Facile.it,Facile.it,neutral,0.51
+SOStariffe,SosTariffe.it,neutral,0.79
+Portale Offerte ARERA,"In sintesi: Usa il Portale Offerte di ARERA per avere una panoramica completa e imparziale, poi eventualmente usa un comparatore privato se preferisci un'interfaccia più semplice o se vuoi essere guidato telefonicamente nella sottoscrizione.",neutral,0.72
+Portale Offerte ARERA,"Il sito ufficiale e più affidabile in Italia per confrontare le offerte di luce e gas è il Portale Offerte, gestito direttamente da ARERA (l'Autorità di Regolazione per Energia Reti e Ambiente) e gestito tecnicamente da Acquirente Unico.",neutral,0.55
+Portale Offerte ARERA,Il Portale Offerte (Il più affidabile),positive,0.6
+Portale Offerte ARERA,Sito: www.ilportaleofferte.it,neutral,0.93
+Segugio.it,"Segugio.it: Molto affidabile, offre una procedura di confronto veloce e chiara.",positive,0.86
+Facile.it,"Facile.it: Molto conosciuto, ha un'ottima interfaccia e permette di confrontare anche altri servizi (assicurazioni, mutui, ecc.).",positive,0.82
+SOStariffe,"SosTariffe.it: Ottimo per chi cerca un confronto rapido e dettagliato, spesso con grafici che aiutano a capire il risparmio.",positive,0.78
+Portale Offerte ARERA,"In sintesi: Se vuoi la massima trasparenza e sicurezza, usa il Portale Offerte di ARERA.",neutral,0.64
+Segugio.it,"Se preferisci un'interfaccia più semplice e veloce, usa Segugio.it o Facile.it.",neutral,0.7
+Facile.it,"Se preferisci un'interfaccia più semplice e veloce, usa Segugio.it o Facile.it.",neutral,0.7

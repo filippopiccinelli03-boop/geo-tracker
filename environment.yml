@@ -6,3 +6,9 @@ dependencies:
   - pandas
   - matplotlib
   - requests
+  - pytorch          # da conda-forge, non da pip: evita il conflitto di libomp su Mac
+  - pip
+  - pip:
+      - transformers
+      - sentencepiece
+      - protobuf

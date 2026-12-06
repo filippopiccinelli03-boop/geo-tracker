@@ -1,6 +1,6 @@
 # ------------------------------------------------------------
 # grafici.py — Fase 3: presentazione dei risultati
-# Crea tre grafici a barre e li salva come immagini PNG.
+# Crea quattro grafici a barre e li salva come immagini PNG.
 # ------------------------------------------------------------
 
 import textwrap  # per andare a capo nelle etichette lunghe
@@ -45,6 +45,27 @@ def grafico_mio_brand_per_domanda(per_domanda, percorso_png):
         ax.text(i, valore + 2, f"{valore:.0f}%", ha="center")
     ax.set_title(f"% di risposte che citano {MIO_BRAND}, per domanda")
     ax.set_ylim(0, 110)
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+    fig.savefig(percorso_png, dpi=150)
+    plt.close(fig)
+
+
+def grafico_sentiment(sentiment, percorso_png):
+    """Barre orizzontali "impilate": per ogni brand, la quota di frasi
+    positive (verde), neutre (grigio) e negative (rosso)."""
+    dati = sentiment.sort_values("positivo_%")  # il brand più positivo in alto
+    fig, ax = plt.subplots(figsize=(8, 5))
+    sinistra = [0] * len(dati)  # dove inizia ogni pezzo di barra
+    for colonna, colore, nome in [("positivo_%", "#2da44e", "positivo"),
+                                  ("neutro_%", "#b0b7c3", "neutro"),
+                                  ("negativo_%", "#cf222e", "negativo")]:
+        ax.barh(dati.index, dati[colonna], left=sinistra, color=colore, label=nome)
+        sinistra = [a + b for a, b in zip(sinistra, dati[colonna])]  # il pezzo dopo parte da qui
+    ax.set_title("Sentiment delle frasi che citano ogni brand")
+    ax.set_xlabel("% delle frasi")
+    ax.set_xlim(0, 100)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=3)  # legenda sotto il grafico
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     fig.savefig(percorso_png, dpi=150)
