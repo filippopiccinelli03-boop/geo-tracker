@@ -8,4 +8,4 @@
 - Struttura della documentazione (README, LICENSE, ACKNOWLEDGMENTS) secondo le indicazioni del corso di Data Mining and Text Analytics (Prof. Alessandro Bruno, IULM, A.A. 2026-2027).
 
 ## Uso dell'AI generativa
-F.P. ha scelto il tema, le domande e i brand da monitorare, ha configurato l'ambiente conda, eseguito e verificato il codice e scritto la documentazione finale. La struttura del codice e la prima versione dei file sono state sviluppate in vibe coding con l'assistenza di **Claude** (Anthropic); ogni riga è stata poi rivista e commentata per poterla spiegare.
+Io ho scelto il tema, le domande e i brand da monitorare, configurato l'ambiente conda, eseguito e verificato il codice e scritto la documentazione finale. La struttura del codice e la prima versione dei file sono state sviluppate in vibe coding con l'assistenza di **Claude** (Anthropic); ogni riga è stata poi rivista e commentata per poterla spiegare.
