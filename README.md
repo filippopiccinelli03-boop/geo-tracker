@@ -64,7 +64,7 @@ Prima esecuzione (fa tutte le domande: con 3 domande x 10 ripetizioni e 5 second
 ```bash
 python main.py
 ```
-Le esecuzioni successive riusano le risposte salvate in `dati/risposte.csv` e chiedono a Gemini solo quelle che mancano (per esempio dopo aver cambiato una domanda in `config.py`). Per ricominciare da zero:
+Le esecuzioni successive riusano le risposte salvate in `dati/risposte.csv` e chiedono a Gemini solo quelle che mancano (per esempio dopo aver cambiato una domanda in `config.py`), serve anche a evitare di non far vedere nulla se all'esame Gemini dovesse crashare. Per ricominciare da zero:
 ```bash
 python main.py --nuova
 ```
